@@ -18,7 +18,7 @@ public:
         int j=end;
         while(nums[j]<=nums[pivot])j--;
         swap(nums[j],nums[pivot]);
-        reverse(nums.begin()+pivot+1,nums.end());
+        sort(nums.begin()+pivot+1,nums.end());
         
 
     }
