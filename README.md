@@ -235,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/vishrutchinta/C-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/vishrutchinta/C-DSA/tree/master/1344-angle-between-hands-of-a-clock) |
+| [2469-convert-the-temperature](https://github.com/vishrutchinta/C-DSA/tree/master/2469-convert-the-temperature) |
 ## Matrix
 |  |
 | ------- |
