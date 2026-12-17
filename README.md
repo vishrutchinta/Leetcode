@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/vishrutchinta/C-DSA/tree/master/0020-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/vishrutchinta/C-DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0443-string-compression](https://github.com/vishrutchinta/C-DSA/tree/master/0443-string-compression) |
+| [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/vishrutchinta/C-DSA/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/vishrutchinta/C-DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Stack
 |  |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0134-gas-station](https://github.com/vishrutchinta/C-DSA/tree/master/0134-gas-station) |
 | [0646-maximum-length-of-pair-chain](https://github.com/vishrutchinta/C-DSA/tree/master/0646-maximum-length-of-pair-chain) |
+| [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/vishrutchinta/C-DSA/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 ## Sliding Window
 |  |
 | ------- |
