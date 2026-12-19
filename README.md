@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/vishrutchinta/C-DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0234-palindrome-linked-list](https://github.com/vishrutchinta/C-DSA/tree/master/0234-palindrome-linked-list) |
 | [0443-string-compression](https://github.com/vishrutchinta/C-DSA/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/vishrutchinta/C-DSA/tree/master/0567-permutation-in-string) |
 ## String
 |  |
 | ------- |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/vishrutchinta/C-DSA/tree/master/0020-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/vishrutchinta/C-DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0443-string-compression](https://github.com/vishrutchinta/C-DSA/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/vishrutchinta/C-DSA/tree/master/0567-permutation-in-string) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/vishrutchinta/C-DSA/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/vishrutchinta/C-DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Stack
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/vishrutchinta/C-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/vishrutchinta/C-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vishrutchinta/C-DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/vishrutchinta/C-DSA/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/vishrutchinta/C-DSA/tree/master/0645-set-mismatch) |
 | [0705-design-hashset](https://github.com/vishrutchinta/C-DSA/tree/master/0705-design-hashset) |
 ## Floyd's Cycle Finding Algorithm
@@ -180,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vishrutchinta/C-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0567-permutation-in-string](https://github.com/vishrutchinta/C-DSA/tree/master/0567-permutation-in-string) |
 ## Simulation
 |  |
 | ------- |
