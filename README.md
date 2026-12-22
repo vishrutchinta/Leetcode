@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vishrutchinta/C-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/vishrutchinta/C-DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/vishrutchinta/C-DSA/tree/master/0020-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/vishrutchinta/C-DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/vishrutchinta/C-DSA/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/vishrutchinta/C-DSA/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/vishrutchinta/C-DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/vishrutchinta/C-DSA/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/vishrutchinta/C-DSA/tree/master/0018-4sum) |
@@ -288,4 +290,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0646-maximum-length-of-pair-chain](https://github.com/vishrutchinta/C-DSA/tree/master/0646-maximum-length-of-pair-chain) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/vishrutchinta/C-DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
