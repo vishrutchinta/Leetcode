@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/vishrutchinta/C-DSA/tree/master/0567-permutation-in-string) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/vishrutchinta/C-DSA/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/vishrutchinta/C-DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [3043-find-the-length-of-the-longest-common-prefix](https://github.com/vishrutchinta/C-DSA/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 ## Stack
 |  |
 | ------- |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/vishrutchinta/C-DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/vishrutchinta/C-DSA/tree/master/1929-concatenation-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/vishrutchinta/C-DSA/tree/master/2073-time-needed-to-buy-tickets) |
+| [3043-find-the-length-of-the-longest-common-prefix](https://github.com/vishrutchinta/C-DSA/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 ## Sorting
 |  |
 | ------- |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/vishrutchinta/C-DSA/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/vishrutchinta/C-DSA/tree/master/0645-set-mismatch) |
 | [0705-design-hashset](https://github.com/vishrutchinta/C-DSA/tree/master/0705-design-hashset) |
+| [3043-find-the-length-of-the-longest-common-prefix](https://github.com/vishrutchinta/C-DSA/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -294,4 +297,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/vishrutchinta/C-DSA/tree/master/0014-longest-common-prefix) |
+| [3043-find-the-length-of-the-longest-common-prefix](https://github.com/vishrutchinta/C-DSA/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 <!---LeetCode Topics End-->
