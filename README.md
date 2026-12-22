@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/vishrutchinta/C-DSA/tree/master/0705-design-hashset) |
 | [0739-daily-temperatures](https://github.com/vishrutchinta/C-DSA/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/vishrutchinta/C-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0860-lemonade-change](https://github.com/vishrutchinta/C-DSA/tree/master/0860-lemonade-change) |
 | [1470-shuffle-the-array](https://github.com/vishrutchinta/C-DSA/tree/master/1470-shuffle-the-array) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/vishrutchinta/C-DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/vishrutchinta/C-DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0134-gas-station](https://github.com/vishrutchinta/C-DSA/tree/master/0134-gas-station) |
 | [0646-maximum-length-of-pair-chain](https://github.com/vishrutchinta/C-DSA/tree/master/0646-maximum-length-of-pair-chain) |
+| [0860-lemonade-change](https://github.com/vishrutchinta/C-DSA/tree/master/0860-lemonade-change) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/vishrutchinta/C-DSA/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 ## Sliding Window
 |  |
